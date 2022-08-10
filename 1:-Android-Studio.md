@@ -1,5 +1,3 @@
-# Android Studio
-
 ## What it basically is
 
 Okay, now that you've read Game Manual 0, you know that Android Studio (Java programming) is one of the environments used in FTC to program the robot. And you're in luck, because that's what we're using.
