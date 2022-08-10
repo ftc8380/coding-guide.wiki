@@ -67,7 +67,7 @@ We notice some helpful fields that show that minimum and maximum position of our
 ### Method Summary
 Below *Field Summary* is *Method Summary*, which shows the methods available for the class. Look through the list of methods and lo and behold...
 
-[Servo.getPosition()](https://gyazo.com/08d88454f77cce69dc70166def9524c9.png)
+![Servo.getPosition()](https://gyazo.com/08d88454f77cce69dc70166def9524c9.png)
 
 `Servo.setPosition()` takes in a double between 0 and 1 and returns... nothing. That's what a void function is.
 
