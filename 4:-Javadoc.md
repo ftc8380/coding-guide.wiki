@@ -33,13 +33,48 @@ We'll eventually land on a section called *Field Summary* in clear italic text, 
 
 This tells us that we the Gamepad class has a field called `right_trigger` which is a float.
 
-### Types
-So we can just...
+### Using information
+We access fields with a period like `objectName.fieldName` we can just...
 ```java
-if(gamepad1.right_trigger) { // THIS IS WRONG
+if(gamepad1.right_trigger) { // WRONG
 ```
 Not quite. Remember, it says that the trigger value is a float, not a boolean. You can't just ask whether a number is true or not, that doesn't make any sense! So let's change our code:
 ```java
 if(gamepad1.right_trigger > 0.5) {
 ```
 There we go. By comparing the trigger value to 0.5, we have a complete boolean statement that can be either true or false - we're checking if the trigger is being pulled at 0.5 or harder. Problem solved!
+
+## Example: Servo position
+Let's try using Javadoc to help us with this:
+```java
+@Override
+public void init() {
+    myServo = hardwareMap.get(Servo.class, "my_servo");
+    // Set servo position to max but idk how to do that
+}
+```
+
+### Finding a class
+Now that we know that our servo is an instance of the Servo class, we can find it right in the sidebar, and click its name to open the Servo page.
+
+### Class info
+![Servo class info](https://gyazo.com/6dd51706b8f1b0cf6137a70f64a3bdeb.png)
+
+### Field Summary
+We notice some helpful fields that show that minimum and maximum position of our servo, but that's not useful to setting its position. Let's look further...
+
+### Method Summary
+Below *Field Summary* is *Method Summary*, which shows the methods available for the class. Look through the list of methods and lo and behold...
+![get position](https://gyazo.com/08d88454f77cce69dc70166def9524c9.png)
+
+`Servo.setPosition()` takes in a double between 0 and 1 and returns... nothing. That's what a void function is.
+
+### Using information
+We call an object's method with `objectName.methodName(/* parameters */);` so let's go ahead and do that.
+```java
+myServo.setPosition(1.0);
+```
+Notice that we're taking everything into account:
+- respect void function by not storing its output in a variable
+- giving it a double, as it is supposed to accept
+- giving it a double between 0 and 1, as directed by FIRST
