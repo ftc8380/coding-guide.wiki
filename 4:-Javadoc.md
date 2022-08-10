@@ -29,6 +29,7 @@ Okay. That looks like some info written by the people at FIRST, and it seems rat
 
 ### Field Summary
 We'll eventually land on a section called *Field Summary* in clear italic text, and it's starting to list some buttons and such. Ooh, look!
+
 ![Right trigger](https://gyazo.com/ce0eccb99d19b418c78e71fca63fcc70.png)
 
 This tells us that we the Gamepad class has a field called `right_trigger` which is a float.
@@ -65,7 +66,8 @@ We notice some helpful fields that show that minimum and maximum position of our
 
 ### Method Summary
 Below *Field Summary* is *Method Summary*, which shows the methods available for the class. Look through the list of methods and lo and behold...
-![get position](https://gyazo.com/08d88454f77cce69dc70166def9524c9.png)
+
+[Servo.getPosition()](https://gyazo.com/08d88454f77cce69dc70166def9524c9.png)
 
 `Servo.setPosition()` takes in a double between 0 and 1 and returns... nothing. That's what a void function is.
 
