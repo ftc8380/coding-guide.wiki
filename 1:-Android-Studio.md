@@ -1,20 +1,23 @@
 ## What it basically is
 
-Okay, now that you've read Game Manual 0, you know that Android Studio (Java programming) is one of the environments used in FTC to program the robot. And you're in luck, because that's what we're using.
+Okay, now that you've read Game Manual 0, you know that Android Studio is one of the environments used in FTC to program the robot. And you're in luck, because that's what we're using.
 
 Basically, you'll use the FTC SDK (Software Development Kit) to make a custom Android app that you'll load onto the robot. Yes, the robot is controlled by either an actual Android phone or a Control Hub, which is basically an Android phone in a box. Android apps are written in Java, so that's what we'll be using.
 
-If you're taking the CS pathway, Java is taught in AP Computer Science A (if you're reading this in the future, say hi to Mr. Huszar for me). However, it's easy enough to learn on the internet. Just find your favorite tutorial and have at it - you'll be okay coming from Python or JavaScript or something like that.
+## Installing Android Studio
 
-## Installing
+If it's not already on your computer, grab the [latest version](https://developer.android.com/studio) and install it. While installing,
+- feel free to uncheck Android Virtual Device (we won't need that)
+- customize light or dark theme to your liking
+- leave everything else as default
 
-### Just listen to Game Manual 0
+## Setting up the code
 
-The team will probably provide for you a laptop with Android Studio on it, so you shouldn't have to worry. But if you wanna work on code on another computer, GM0 has already talked about installing Android Studio, so just follow that. There are a few things I'd like to point out, though:
+We might use custom versions of the SDK, instead of the default one provided by FIRST. You'll probably want to go to the [team GitHub](https://github.com/ftc8380). Find and navigate to the latest one - it probably has the year in its name like "2022-2023-robot1".
 
-### Custom SDKs
+Then you can click the big green **Code** button in the top right and download a ZIP of the code. Extract it onto your computer in an obvious place, like your desktop.
 
-We might use custom versions of the SDK. Instead of [FtcRobotController](https://github.com/FIRST-Tech-Challenge/FtcRobotController), I'll list here some of the custom repositories you can download and set up instead.
+After that, follow [this](https://gm0.org/en/latest/docs/software/getting-started/using-android-studio.html#opening-the-sdk-on-android-studio) part of GM0: do steps 1-5 under **Opening the SDK on Android Studio** but before **Layout**.
 
 ### Gradle sync failing?
 
