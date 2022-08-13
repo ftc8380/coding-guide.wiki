@@ -17,11 +17,19 @@ We might use custom versions of the SDK, instead of the default one provided by 
 
 Then you can click the big green **Code** button in the top right and download a ZIP of the code. Extract it onto your computer in an obvious place, like your desktop.
 
-After that, follow [this](https://gm0.org/en/latest/docs/software/getting-started/using-android-studio.html#opening-the-sdk-on-android-studio) part of GM0: do steps 1-5 under **Opening the SDK on Android Studio** but before **Layout**.
+Then, open Android Studio to the "Welcome to Android Studio" screen (it's small and gray) and click the **Open* button next to New Project. Then navigate to wherever you unzipped the code and choose the folder that corresponds to the project.
 
-### Gradle sync failing?
+**IMPORTANT: If you see a folder inside another folder and both have the same name, choose the second one.**
 
-Additionally, your Gradle sync might fail for some unknown reason, and it's probably going to frustrate you as it did for me. This is usually because you have the wrong version of the Android SDK. You can change it like so:
+![Choose the inner folder](https://user-images.githubusercontent.com/48189055/184463777-b9a8165c-160c-4985-a0f0-fe16a03879cf.png)
+
+Then click OK and wait as Android imports your new project.
+
+### Gradle sync
+
+Then, take a break and pay attention to the bottom part of your newly-opened Android Studio window. You should see something about a "Gradle Sync". Just wait for it to execute - hopefully it succeeds.
+
+On first install, your Gradle sync might fail for some unknown reason, and it's probably going to frustrate you as it did for me. This is usually because you have the wrong version of the Android SDK. You can change it like so:
 
 **File (upper left)** --> **Settings** --> **Appearance & Behavior** --> **System Settings** --> **Android SDK**
 
