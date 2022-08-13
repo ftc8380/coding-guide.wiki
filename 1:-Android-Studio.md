@@ -13,6 +13,8 @@ If it's not already on your computer, grab the [latest version](https://develope
 
 ## Setting up the code
 
+**Download the one from 8380, not the one that GM0 links you to**
+
 We might use custom versions of the SDK, instead of the default one provided by FIRST. You'll probably want to go to the [team GitHub](https://github.com/ftc8380). Find and navigate to the latest one - it probably has the year in its name like "2022-2023-robot1".
 
 Then you can click the big green **Code** button in the top right and download a ZIP of the code. Extract it onto your computer in an obvious place, like your desktop.
