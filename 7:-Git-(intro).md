@@ -30,21 +30,4 @@ Git is a smart cookie so it only pushes the commits that the remote repo doesn't
 Remember that there could be multiple people working on code, so the remote repo is where changes will be shared. It's on you to update (read: pull) periodically so that your local repo stays up to date. As a matter of fact, Git will often straight up deny your pushes if you haven't been caught up.
 
 ## Git and Android Studio
-GitHub's guide lists a bunch of commands. So long as you have Git installed properly, those commands are valid - you can run them from Android Studio by finding the Terminal button somewhere in the lower left. But it turns out that Android Studio has its own interface, to save you a few keystrokes.
-
-### Setting it up
-**If you originally used Get from VCS to grab the project, this step will probably have been done automatically for you and it's likely safe to skip.**
-
-Go up to the very top of you screen and look for **Git**. If it says VCS instead, then click it and choose the first option, "Enable Version Control Integration", select Git, and click OK.
-
-Click Git at the top, and look for **Manage Remotes**. If you don't see that option, you may need to open the Android Studio terminal and type `git init`, then restart Android Studio. After you've clicked Manage Remotes, add a new remote with the + sign with the name `origin` and the URL of the source code repo:
-![image](https://user-images.githubusercontent.com/48189055/184992359-3d9a9c5d-f117-4846-8585-907872674203.png)
-If the origin remote is already listed, then change its URL accordingly.
-
-Now choose **pull** and select `master`, then OK. If it says something like "Press CTRL+F5 to update branches", then do that and wait a few seconds. 
-
-Open up the terminal and type `git log`. If it says something about there being no commits, run the following:
-```sh
-git reset --hard origin/master
-```
-**BACKUP ANY WORK YOU'VE DONE BEFORE DOING THIS**
+GitHub's guide lists a bunch of commands. So long as you have Git installed properly, those commands are valid - you can run them from Android Studio by finding the Terminal button somewhere in the lower left. But it turns out that Android Studio has its own interface, to save you a few keystrokes. In the next few page(s) you'll learn how to use said interface.
