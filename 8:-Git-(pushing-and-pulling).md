@@ -40,3 +40,6 @@ Now you can click **Commit**.
 ## Pushing
 Simple enough. Go up to Git --> Push and through this panel you can review what exactly you're pushing before you do so.
 ![Git push](https://user-images.githubusercontent.com/48189055/185003807-7d55dbc2-fae0-418e-a584-5c4a1cacc9b0.png)
+
+### Logging into GitHub
+You may be prompted with a big blue button to log in to GitHub. Don't do that; they stopped supporting it. Find the button next to it and log in with a token instead. Hit the **Generate** button, generate your token in your GitHub settings, and paste it in.
