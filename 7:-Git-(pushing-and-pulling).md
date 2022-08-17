@@ -43,3 +43,6 @@ Simple enough. Go up to Git --> Push and through this panel you can review what 
 
 ### Logging into GitHub
 You may be prompted with a big blue button to log in to GitHub. Don't do that; they stopped supporting it. Find the button next to it and log in with a token instead. Hit the **Generate** button, generate your token in your GitHub settings, and paste it in.
+
+### Notifying teammates
+Whenever you push something, you should let the other programmers know so they can pull in your commit(s). Pinging them in Discord is usually enough.
