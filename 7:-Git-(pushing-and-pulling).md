@@ -10,7 +10,7 @@ Assuming you've configured Git properly, pulling is pretty easy. Go up to **Git*
 ## Committing
 
 ### Identify yourself
-First [sign up for GitHub] if you don't have an account already. Then contact the owner of the FTC8380 organization to grant you access. At the moment, this is [Matt](https://lookup.guru/362723967825608707) on Discord.
+First [sign up for GitHub](https://github.com/signup) if you don't have an account already. Then contact the owner of the FTC8380 organization to grant you access. At the moment, this is [Matt](https://lookup.guru/362723967825608707) on Discord.
 
 Before you commit, make sure that Git knows who you are. Try this in a terminal window:
 ```sh
