@@ -13,6 +13,8 @@ You haven't committed any of your current changes, but you'd like to get rid of 
 - Select Reset Type: Hard
 - Hit **Reset**
 
+If you have committed said changes and want to DESTROY THOSE COMMITS, find the text box saying `HEAD` and replace it with `origin/master`. This assumes that you've pulled recently... which you've been doing, yes?
+
 ### Resetting a single file
 Although this technically doesn't require the reset functionality, it's still good to have. If you can't CTRL+Z your file back to the latest commit, you can right click the tab showing its filename, go all the way down to Git, then find **Rollback**. You can also get there quicker with the CTRL+ALT+Z shortcut. This is like doing a hard reset, but for only one file.
 
