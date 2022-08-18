@@ -7,16 +7,16 @@ You can find it by going up to the top: Git --> Reset HEAD...
 ![Git reset](https://user-images.githubusercontent.com/48189055/185240276-f0f5cf74-dd19-4deb-8c3d-1e688019965f.png)
 
 ### Getting back to the remote
-Let's say you've messed something up dearly and want to discard all of your local work. You could just head back to the Android Studio part of this guide and get the project from VCS again, but that sounds like overkill.
+Let's say you've messed something up dearly and want to discard all of your local work and go back to whatever's on GitHub. You could just head back to the Android Studio part of this guide and get the project from VCS again, but that sounds like overkill.
 
-You haven't committed any of your current changes, but you'd like to get rid of them permanently. In that case, just
-- Select Reset Type: Hard
-- Hit **Reset**
+If you'd like to get rid of your changes permanently, **do a pull first** (doesn't matter if it fails) and then reset with these settings:
 
-If you have committed said changes and want to DESTROY THOSE COMMITS, find the text box saying `HEAD` and replace it with `origin/master`. This assumes that you've pulled recently... which you've been doing, yes?
+![Resetting to origin/master](https://user-images.githubusercontent.com/48189055/185265170-1eadbe16-5633-4f3f-aa9c-e43cce53df4d.png)
 
 ### Resetting a single file
 Although this technically doesn't require the reset functionality, it's still good to have. If you can't CTRL+Z your file back to the latest commit, you can right click the tab showing its filename, go all the way down to Git, then find **Rollback**. You can also get there quicker with the CTRL+ALT+Z shortcut. This is like doing a hard reset, but for only one file.
+
+This only goes as far as the previous commit, so if you've already committed some really bad changes (you really shouldn't have, what were you thinking), keep reading.
 
 ### Undoing a commit
 **⚠ DO NOT DO THIS FOR COMMITS THAT EXIST ON THE REMOTE REPO ⚠**
