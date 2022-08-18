@@ -40,10 +40,10 @@ Sometimes, when you try to pull, you may see an error like below:
 What it means is that your changes are somehow conflicting with the latest commits from the remote repo. Maybe you and another programmer are editing the same line(s) of the same file.
 
 ### Forget my changes, just pull
-If you're OK with losing your current work, you can go back up and do a Reset Type: Hard reset to HEAD. If you haven't committed anything, it should reset your changes such that you're now in a state where you can pull.
+If you're OK with losing your current work, you can go back up and do a Reset Type: Hard reset to HEAD. If you haven't committed anything, it should reset your changes and enable you to pull.
 
 ### Keep my changes to one file
-If your changes only exist in one file, you could always just copy them to your clipboard, hard reset to HEAD, then paste them back in.
+If your changes only exist in one file, you could always just copy them to your clipboard, hard reset to HEAD, do your pull, and then paste them back in.
 
 ### Keep my changes to multiple files
 If you run into conflicts with multiple files, things get trickier.
