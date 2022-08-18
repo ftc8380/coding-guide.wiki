@@ -13,6 +13,9 @@ You haven't committed any of your current changes, but you'd like to get rid of 
 - Select Reset Type: Hard
 - Hit **Reset**
 
+### Resetting a single file
+Although this technically doesn't require the reset functionality, it's still good to have. If you can't CTRL+Z your file back to the latest commit, you can right click the tab showing its filename, go all the way down to Git, then find **Rollback**. You can also get there quicker with the CTRL+ALT+Z shortcut. This is like doing a hard reset, but for only one file.
+
 ### Undoing a commit
 **⚠ DO NOT DO THIS FOR COMMITS THAT EXIST ON THE REMOTE REPO ⚠**
 
