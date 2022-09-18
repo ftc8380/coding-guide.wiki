@@ -1,1 +1,12 @@
-Test
+- [Home](https://github.com/ftc8380/coding-guide/wiki)
+- [Android Studio](https://github.com/ftc8380/coding-guide/wiki/Android-Studio)
+- [Opmodes and the SDK](https://github.com/ftc8380/coding-guide/wiki/Opmodes)
+  - [Simple opmode (walkthrough)](https://github.com/ftc8380/coding-guide/wiki/Simple-opmode-(walkthrough))
+  - [Javadoc](https://github.com/ftc8380/coding-guide/wiki/Javadoc)
+  - [LinearOpMode](https://github.com/ftc8380/coding-guide/wiki/LinearOpMode)
+- [Git](https://github.com/ftc8380/coding-guide/wiki/Git-(intro))
+  - [Pushing and pulling](https://github.com/ftc8380/coding-guide/wiki/Git-(pushing-and-pulling))
+  - [Helpful tips](https://github.com/ftc8380/coding-guide/wiki/Git-(tips))
+- [Roadrunner](https://github.com/ftc8380/coding-guide/wiki/Roadrunner)
+  - [MeepMeep](https://github.com/ftc8380/coding-guide/wiki/MeepMeep)
+
