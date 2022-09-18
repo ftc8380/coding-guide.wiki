@@ -22,9 +22,9 @@ If it's not already on your computer, grab the [latest version](https://develope
 
 **Be sure to use the team's codebase, not the one that GM0 links you to**
 
-We might use custom versions of the SDK, instead of the default one provided by FIRST. You'll probably want to go to the [team GitHub](https://github.com/ftc8380). Find and navigate to the latest one - it probably has the year in its name like "2022-2023-robot1".
+We might use custom versions of the SDK, instead of the default one provided by FIRST. You'll probably want to go to the [team GitHub](https://github.com/ftc8380). Find and navigate to the latest one - it should be named after the season.
 
-Then go into the small "Welcome to Android Studio" screen and click the **Get from VCS** button. Leave version control as Git but enter the GitHub link of our code: something like `https://github.com/2022-2023-robot1`. Then click Clone.
+Then go into the small "Welcome to Android Studio" screen and click the **Get from VCS** button. Leave version control as Git but enter the GitHub link of our code: something like `https://github.com/ftc8380/powerplay`. Then click Clone.
 
 Then click OK and wait as Android imports your new project.
 
