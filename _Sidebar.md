@@ -7,6 +7,7 @@
 - [Git](https://github.com/ftc8380/coding-guide/wiki/Git-(intro))
   - [Pushing and pulling](https://github.com/ftc8380/coding-guide/wiki/Git-(pushing-and-pulling))
   - [Helpful tips](https://github.com/ftc8380/coding-guide/wiki/Git-(tips))
+- [Teleop](https://github.com/ftc8380/coding-guide/wiki/Teleop)
 - [Roadrunner](https://github.com/ftc8380/coding-guide/wiki/Roadrunner)
   - [MeepMeep](https://github.com/ftc8380/coding-guide/wiki/MeepMeep)
 
